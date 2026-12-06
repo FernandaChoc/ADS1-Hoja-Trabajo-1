@@ -6,7 +6,8 @@ const PORT = 3000;
 app.get('/', (req, res) => {
     res.json({
         nombre: 'María Fernanda Choc Choc',
-        cancionFavorita: 'Everything On Fire- Maua Toakley'
+        albumFavorito: 'Head or Heart',
+        artista: 'Christina Perri'
     });
 });
 
